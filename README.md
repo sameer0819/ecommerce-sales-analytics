@@ -6,7 +6,7 @@
 
 > An end-to-end analytics project: I designed a **12-table relational database in MySQL**, wrote **dozens of analytical queries** (CTEs, window functions, 2 views, 2 stored procedures, a trigger, RFM segmentation), and built an **interactive Excel dashboard** on a Power Pivot data model with DAX measures, slicers and a timeline.
 
-![Dashboard Preview](images/dashboard.jpeg)
+![Dashboard Preview](Images/dashboard.png)
 
 ---
 
@@ -102,7 +102,7 @@ erDiagram
 
 ## 💻 SQL Highlights
 
-The full analysis is in [`sql/03_analysis_queries.sql`](sql/03_analysis_queries.sql). It covers:
+The full analysis is in [`analysis_queries.sql`](analysis_queries.sql). It covers:
 
 - **Business KPIs:** revenue, AOV, return rate, customer count
 - **Customer analytics:** lifetime value, repeat customers, RFM segmentation, registration-month cohorts
@@ -142,7 +142,7 @@ GROUP BY c.customerid, customer_name;
 
 ```
 ecommerce-sales-analytics/
-├── AnalyticQuery.sql
+├── analysis_queries.sql
 │     
 ├── excel/
 │   └── E_Commerce_Dashboard.xlsx  # Power Pivot model + dashboard
@@ -155,7 +155,7 @@ ecommerce-sales-analytics/
 
 ## ▶️ How to Run
 
-1. **Database:** in MySQL 8, run `01_schema.sql`, then `02_sample_data.sql`, then `03_analysis_queries.sql`.
+1. **Database:** in MySQL 8, run `analysis_queries.sql`.
 2. **Dashboard:** open `excel/E_Commerce_Dashboard.xlsx` in Excel 2016 or later (Windows, Power Pivot enabled). Use the slicers and timeline on the **Dashboard** sheet. The **Pivots** button opens the supporting pivot tables.
 
 ---
