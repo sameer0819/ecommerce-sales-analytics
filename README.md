@@ -6,7 +6,7 @@
 
 > An end-to-end analytics project: I designed a **12-table relational database in MySQL**, wrote **dozens of analytical queries** (CTEs, window functions, 2 views, 2 stored procedures, a trigger, RFM segmentation), and built an **interactive Excel dashboard** on a Power Pivot data model with DAX measures, slicers and a timeline.
 
-![Dashboard Preview](images/dashboard.png)
+![Dashboard Preview](images/dashboard.jpeg)
 
 ---
 
